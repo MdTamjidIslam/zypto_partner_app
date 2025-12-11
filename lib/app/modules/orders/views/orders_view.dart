@@ -73,19 +73,6 @@ class OrdersView extends GetView<OrdersController> {
             ),
           ],
         ),
-        // appBar: AppBar(
-        //   title: const Text('Orders'),
-        //   bottom: const TabBar(
-        //     isScrollable: false,
-        //     tabs: [
-        //       Tab(text: 'All'),
-        //       Tab(text: 'Ongoing'),
-        //       Tab(text: 'Pending'),
-        //       Tab(text: 'Completed'),
-        //
-        //     ],
-        //   ),
-        // ),
 
 
 
@@ -121,7 +108,7 @@ class _OrderList extends StatelessWidget {
       }
 
       return ListView.builder(
-        padding: const EdgeInsets.all(12),
+        padding: const EdgeInsets.all(10),
         itemCount: orders.length,
         itemBuilder: (context, index) {
           final order = orders[index];
@@ -147,7 +134,7 @@ class _OrderList extends StatelessWidget {
                       fontSize: 16,
                     ),
                   ),
-                  const SizedBox(height: 4),
+                  const SizedBox(height: 3),
                   _OrderStatusChip(status: order.status),
                 ],
               ),
